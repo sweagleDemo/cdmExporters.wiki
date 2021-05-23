@@ -11,4 +11,4 @@ The response status is set to error in case the nodeName argument value is
 
 The response status is set to success in case the nodeName is not found. An empty response object is provided in that case. 
 
-![exporterResponse object](https://github.com/sweagleDemo/cdmExporters/blob/main/img/exporterResponse.png)
+
