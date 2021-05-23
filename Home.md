@@ -10,3 +10,15 @@ the exporter response object has the following structure.
 
 when the state is "success" the exporter_result contains the actual result from the exporter logic. when the state is "error" the exporter_result object does not exist and the "errors" will contain a description of the issue. 
 
+## creating new exporter arguments
+
+The UI is not yet available to create new arguments. For the time being create the arguments in a background script
+
+`
+var exporterVersionSysId="90b07ee1b7d030107a93b761de11a937" //put here the sysId of the exporter version - you can copy paste from the URL in browser
+var argName="keyName" //put here the name of the argument
+var argDefaultValue="" //put here optionally a default value for the argument
+var argMandatory="true" //make the argument mandatory or not
+
+var exporterManager = new CdmExporterManager();
+var exporterArgument = exporterManager.createExporterArgument(exporterVersionSysId, argName, argDefaultValue, true);`
