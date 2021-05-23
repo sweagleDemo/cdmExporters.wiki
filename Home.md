@@ -1,8 +1,8 @@
-# Welcome to the cdmExporters wiki!
+## Welcome to the cdmExporters wiki!
 
 exporters are a way to consume data from the snapshot. 
 
-# exporter response
+## exporter response
 
 the exporter response object has the following structure. 
 
