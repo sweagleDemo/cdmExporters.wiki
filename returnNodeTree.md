@@ -13,7 +13,7 @@ The response status is set to success in case the nodeName is not found. An empt
 
 ## example script
 
-the example script allows to create an exporter request, and collect the request response. The script requires 4 arguments which can either be provided as arguments on the command line, or entered interactively in run mode. 
+the example script allows to create an exporter request, and collect the request response. The script requires 5 arguments which can either be provided as arguments on the command line, or entered interactively in run mode. 
 
 1. the application name
 2. the deployable name
