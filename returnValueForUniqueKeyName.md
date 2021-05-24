@@ -1,6 +1,8 @@
 ## description
 
-an exporter which returns the value for a keyName in the snapshot. The keyName is expected to be unique in the snapshot. In case the provided keyName is found more than once it returns an error. 
+An exporter which returns the value for a keyName in the snapshot. Unlike the [return value for a keyName at a nodeName](https://github.com/sweagleDemo/cdmExporters/wiki/returnValueForKeyAtNodeName) exporter, in this case the keyName is expected to be unique all across the snapshot data model. 
+
+In case the provided keyName is found more than once it returns an error. 
 
 The argument value must be passed on as stringified text. 
 
