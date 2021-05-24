@@ -23,3 +23,14 @@ var argMandatory="true" //make the argument mandatory or not
 var exporterManager = new CdmExporterManager();
 var exporterArgument = exporterManager.createExporterArgument(exporterVersionSysId, argName, argDefaultValue, true);
 ```
+
+## testing an exporter
+
+The UI is not yet available to test run an exporter. For the time being use a background script to test run your exporter (draft or published).
+
+```javascript
+var exporterVersionSysId="90b07..937" //put here the sysId of the exporter version - you can copy paste from the URL in browser
+var myExp = new CdmExporterManager().executeExporterByVersionId(exporterVersionSysId,"app-demo-1620729866","PRD","SNAP0001043","","{\"keyName\":\"dbPort\"}","json","","test");
+gs.info(JSON.stringify(myExp))
+
+```
