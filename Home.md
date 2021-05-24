@@ -23,8 +23,9 @@ var argMandatory="true" //make the argument mandatory or not
 var exporterManager = new CdmExporterManager();
 var exporterArgument = exporterManager.createExporterArgument(exporterVersionSysId, argName, argDefaultValue, true);
 ```
-Note that arguments needs to be provided as a map. example is
-`"{\"keyName\":\"dbPort\",\"nodeName\":\"serviceDelivery\"}"`
+Note that arguments needs to be provided as a map and stringified. Example is
+`"{\"keyName\":\"heapSize\",\"nodeName\":\"serviceDelivery\"}"`. When using in a cURL call the arguments must be urlEncoded. Example is `%7B%22keyName%22%3A%22heapSize%22%2C%22nodeName%22%3A%22deliveryService%22%7D`
+
 
 ## testing an exporter
 
