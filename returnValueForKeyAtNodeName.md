@@ -1,8 +1,8 @@
 ## description
 
-An exporter which returns the value for a keyName which is part of a node in the snapshot. The provided keyName can either be directly defined to the provided nodeName, or somewhere lower in the data model to one of the children of the nodeName.
+An exporter which returns the value for a keyName which is part of a node in the snapshot. The provided keyName can either be directly defined to the provided nodeName, or somewhere lower in the data model to one of the children of the nodeName. The difference with [return value for a unique keyName](https://github.com/sweagleDemo/cdmExporters/wiki/returnValueForUniqueKey) exporter is that the keyName only needs to be unique within the subtree of the provided nodeName. 
 
-The keyName NodeName combination is expected to be unique in the snapshot. In case the provided keyName NodeName is found more than once it returns an error. 
+The keyName NodeName combination is expected to be unique in the snapshot. In case the provided keyName NodeName combination is found more than once it returns an error. 
 
 The argument values must be passed on as stringified (or urlEncoded text). 
 
